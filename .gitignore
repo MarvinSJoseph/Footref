@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+.venv/
+venv/
+
+# secrets
+.env
+.streamlit/secrets.toml
+
+# data is downloaded, not stored here
+*.csv
+*.zip
+
+# video and music
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.m4a
+static/
+
+# charts drawn again on your PC
+/charts/
+/python/charts/
